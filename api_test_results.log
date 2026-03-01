@@ -1,0 +1,8 @@
+[GET] /api/v1/                            -> Status: 200 | body: "404 Not Found"
+[GET] /api/v1/product/featured            -> Status: 200 | body: {"success":true,"featured":[{"_id":"69a41c6e425ed071e0effb24","sku":"ax-fc-2000"
+[GET] /api/v1/product/filter              -> Status: 200 | body: {"success":true,"count":18,"products":[{"_id":"69a41c6e425ed071e0effb37","sku":"
+[GET] /api/v1/product/filterOptions       -> Status: 200 | body: {"success":true,"colors":["Black","Blue","Clear","Green","Grey","Orange","White"
+[GET] /api/v1/product/options             -> Status: 200 | body: {"success":true,"brandOptions":["Auronix Pro","Auronix Maint","Auronix Aero","Au
+[GET] /api/v1/admin/dashboard-stats       -> Status: 401 | body: {"success":false,"message":"Token not found"}
+[GET] /api/v1/category                    -> Status: 401 | body: {"success":false,"message":"Token not found"}
+[GET] /api/v1/brands                      -> Status: 401 | body: {"success":false,"message":"Token not found"}
