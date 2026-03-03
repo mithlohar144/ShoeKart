@@ -139,7 +139,7 @@ const Footer = () => {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                Sumil Suthar
+                Sumit
               </Link>
             </p>
           </div>
